@@ -1,0 +1,20 @@
+module ride-sharing
+
+go 1.23.0
+
+require go.mongodb.org/mongo-driver v1.13.0
+
+require (
+	github.com/gorilla/websocket v1.5.3
+	github.com/mmcloughlin/geohash v0.10.0
+	github.com/rabbitmq/amqp091-go v1.10.0
+	google.golang.org/grpc v1.75.0
+	google.golang.org/protobuf v1.36.8
+)
+
+require (
+	golang.org/x/net v0.41.0 // indirect
+	golang.org/x/sys v0.33.0 // indirect
+	golang.org/x/text v0.26.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20250707201910-8d1bb00bc6a7 // indirect
+)
